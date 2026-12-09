@@ -1,10 +1,14 @@
 ## Hi there 👋
 Currently Working on:
-- <a href = "https://github.com/kishyassin/goframe"> Goframe </a> a Go package inspired by Python's Pandas, for data manipulation and analysis.
+- MLops Roadmap
 
 I'm currently learning:
-- Java
-- Golang
+- Docker
+- Kubernetes
+- Terraform
+- CI/CD
+- DVC (Data Version Control)
+- MLflow
 
 <!--
 **cs168898/cs168898** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
