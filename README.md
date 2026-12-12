@@ -9,6 +9,7 @@ I'm currently learning:
 - CI/CD
 - DVC (Data Version Control)
 - MLflow
+- Evidently (For data drift monitoring)
 
 <!--
 **cs168898/cs168898** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
